@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Docs: Gladys zones are not read by the integration (the SDK cannot); create them as OwnTracks regions.
+
 ## [1.0.1] - 2026-10-22
 
 ### Security

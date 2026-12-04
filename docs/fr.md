@@ -180,6 +180,9 @@ position, lien vers la carte (si partagé).
 
 ## Limites
 
+- Les **zones de Gladys** ne sont pas utilisées : le SDK des intégrations
+  externes ne permet pas de les lire. Recréez-les comme régions dans
+  l'application OwnTracks (menu Régions), avec le même nom si vous voulez.
 - Lecture seule : l'intégration n'envoie jamais rien aux téléphones (ni
   configuration à distance, ni demande de position).
 - Pas d'historique : seulement la dernière position. Pour l'historique et les
