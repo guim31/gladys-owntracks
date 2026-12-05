@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-05
+
 ### Changed
 
 - Docs: Gladys zones are not read by the integration (the SDK cannot); create them as OwnTracks regions.
@@ -43,6 +45,7 @@ the notes of the version's GitHub Release.
   links); never in the logs.
 - Texts and documentation in English, French, German and Spanish.
 
-[Unreleased]: https://github.com/guim31/gladys-owntracks/compare/v1.0.1...HEAD
+[Unreleased]: https://github.com/guim31/gladys-owntracks/compare/v1.0.2...HEAD
+[1.0.2]: https://github.com/guim31/gladys-owntracks/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/guim31/gladys-owntracks/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/guim31/gladys-owntracks/releases/tag/v1.0.0
