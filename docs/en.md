@@ -161,6 +161,9 @@ shared).
 
 ## Limits
 
+- **Gladys zones** are not used: the SDK of external integrations cannot read
+  them. Create the same areas as regions in the OwnTracks app (Regions menu),
+  with the same names if you like.
 - Read only: the integration never sends anything to the phones (no remote
   configuration, no position request).
 - No history: the latest position only. For the history and statistics, see

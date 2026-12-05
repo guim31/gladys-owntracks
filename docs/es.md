@@ -173,6 +173,9 @@ mapa (si se comparte).
 
 ## Limitaciones
 
+- Las **zonas de Gladys** no se usan: el SDK de las integraciones externas no
+  puede leerlas. Crea las mismas zonas como regiones en la app OwnTracks (menú
+  Regiones), con el mismo nombre si quieres.
 - Solo lectura: la integración nunca envía nada a los teléfonos (ni
   configuración remota, ni petición de posición).
 - Sin historial: solo la última posición. Para el historial y las

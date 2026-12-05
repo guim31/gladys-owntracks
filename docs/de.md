@@ -176,6 +176,9 @@ Kartenlink (falls geteilt).
 
 ## Grenzen
 
+- Die **Zonen von Gladys** werden nicht genutzt: Das SDK der externen
+  Integrationen kann sie nicht lesen. Lege dieselben Bereiche als Regionen in
+  der OwnTracks-App an (Menü Regionen), gern mit demselben Namen.
 - Nur lesend: Die Integration sendet nie etwas an die Telefone (keine
   Fernkonfiguration, keine Positionsanfrage).
 - Kein Verlauf: nur die letzte Position. Für Verlauf und Statistiken siehe die
